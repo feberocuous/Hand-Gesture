@@ -1,10 +1,10 @@
-# ✋ Hand Landmark Detection with MediaPipe and OpenCV
+# Hand Landmark Detection with MediaPipe and OpenCV
 
 A lightweight Python application that performs **real-time hand landmark detection** using **MediaPipe** and **OpenCV**. The application detects hands from a webcam or a static image and draws the **21 MediaPipe hand landmarks** along with their connections.
 
 ---
 
-# 🚀 Setup & Installation
+# Setup & Installation
 
 ## 1. Clone the Repository
 
@@ -47,7 +47,7 @@ python -m pip install -r requirements.txt
 
 ---
 
-# ▶️ Running the Project
+# Running the Project
 
 ## Webcam Detection
 
@@ -69,7 +69,7 @@ python main.py --image path/to/image.jpg --output output.jpg
 
 ---
 
-# 📖 About
+# About
 
 This project implements a **real-time hand landmark detection system** using **MediaPipe Hands** and **OpenCV**.
 
@@ -85,7 +85,7 @@ This project serves as a foundation for applications such as:
 
 ---
 
-# ✨ Features
+# Features
 
 - ✅ Real-time hand landmark detection
 - ✅ Detects up to one hand (configurable)
@@ -108,7 +108,7 @@ This project serves as a foundation for applications such as:
 
 ---
 
-# 📂 Project Structure
+# Project Structure
 
 ```text
 .
@@ -120,7 +120,7 @@ This project serves as a foundation for applications such as:
 
 ---
 
-# ⚙️ Command-Line Arguments
+# Command-Line Arguments
 
 | Argument | Description | Default |
 |----------|-------------|---------|
@@ -156,7 +156,7 @@ python main.py --image images/hand.jpg --output result.jpg
 
 ---
 
-# 📦 Requirements
+# Requirements
 
 The project depends on:
 
@@ -174,7 +174,7 @@ pip install opencv-python mediapipe numpy
 
 ---
 
-# 📝 Notes
+# Notes
 
 - Press **Q** to exit the webcam window.
 - The application automatically detects and draws hand landmarks.
